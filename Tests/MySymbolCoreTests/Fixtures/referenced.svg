@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <path id="arm" d="M0 0H12V34H0Z"/>
+  </defs>
+  <g fill="#000000">
+    <circle cx="60" cy="32" r="16"/>
+    <path d="M32 50H88V96H32Z"/>
+    <use href="#arm" x="18" y="52"/>
+    <use href="#arm" x="90" y="52"/>
+  </g>
+</svg>
